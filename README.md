@@ -73,5 +73,5 @@ I'm a **PhD candidate in Computational & Anatomical Pathology** at the **Univers
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnovuyoNotsonono&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnovuyoNotsonono&theme=dark&hide_border=true&background=0D1117&ring=3DFF8A&fire=3DFF8A&currStreakLabel=3DFF8A" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnovuyoNotsonono&theme=dark&hide_border=true&background=0D1117&ring=3DFF8A&fire=3DFF8A&currStreakLabel=3DFF8A&v=2" />
 </p>
