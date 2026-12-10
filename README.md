@@ -19,16 +19,18 @@ I'm a **PhD candidate in Computational & Anatomical Pathology** at the **Univers
 ## 🌐 Socials
 
 <p align="center">
-  <a href="https://www.toptal.com/resume/YOUR-TOPTAL-PROFILE"><img src="https://img.shields.io/badge/Toptal-Hire_Me-3863A0?style=for-the-badge&logo=toptal&logoColor=white" /></a>
-  <a href="mailto:anovuyo.notsonono@toptal.com"><img src="https://img.shields.io/badge/Toptal_Email-Contact-204ECF?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Toptal_Slack-Anovuyo_Notsonono-4A154B?style=for-the-badge&logo=slack&logoColor=white" />
   <a href="https://www.linkedin.com/in/anovuyo-notsonono-313378258"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:arenovuyor@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://orcid.org/YOUR-ORCID-ID"><img src="https://img.shields.io/badge/ORCID-View_Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
-  <a href="https://www.researchgate.net/profile/YOUR_PROFILE"><img src="https://img.shields.io/badge/ResearchGate-Connect-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" /></a>
-  <a href="https://scholar.google.com/citations?user=YOUR_ID"><img src="https://img.shields.io/badge/Google_Scholar-Visit-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+  <a href="https://orcid.org/0000-0002-9157-8152"><img src="https://img.shields.io/badge/ORCID-View_Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://huggingface.co/Anovuyo"><img src="https://img.shields.io/badge/Hugging_Face-Follow-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
   <a href="https://www.kaggle.com/anovuyonotsonono"><img src="https://img.shields.io/badge/Kaggle-Visit-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="https://wa.me/27XXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://wa.me/27657002042"><img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.toptal.com/resume/https://www.toptal.com/stem/resume/anovuyo-notsonono?preview"><img src="https://img.shields.io/badge/Toptal-Hire_Me-3863A0?style=for-the-badge&logo=toptal&logoColor=white" /></a>
+  <a href="mailto:anovuyo.notsonono@toptal.com"><img src="https://img.shields.io/badge/Toptal_Email-Contact-204ECF?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Toptal_Slack-Anovuyo_Notsonono-4A154B?style=for-the-badge&logo=slack&logoColor=white" />
 </p>
 
 ## 👩🏾‍💻 Projects
